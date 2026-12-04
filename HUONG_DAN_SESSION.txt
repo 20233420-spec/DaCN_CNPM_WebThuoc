@@ -1,0 +1,7 @@
+HUONG DAN SESSION
+- Sao luu website, giai nen patch vao dung thu muc BANTHUOC_chot. Khong can SQL.
+- Dang nhap lai admin o login.php, mo index.php tab khac va dang nhap customer.
+- Admin va staff chia se phien noi bo; customer co phien rieng. Hai customer trong cung trinh duyet van chia se phien.
+- Dang xuat tu admin chi xoa phien noi bo; tu index chi xoa phien customer.
+- Khong thay doi nghiep vu VNPay/voucher. Doi cookie co the lam mat gio hang/phien cu; doi soat giao dich dang cho truoc khi cap nhat.
+- Can kiem thu tren XAMPP voi database thuc.
